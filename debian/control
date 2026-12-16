@@ -18,7 +18,12 @@ Homepage: https://github.com/elementary/panel-keyboard
 
 Package: io.elementary.panel.keyboard
 Architecture: any
-Depends: gkbd-capplet, xkb-data, ${misc:Depends}, ${shlibs:Depends}
+Depends:
+  gala (>= 9.0.0),
+  gkbd-capplet,
+  xkb-data,
+  ${misc:Depends},
+  ${shlibs:Depends}
 Enhances: wingpanel
 Description: WingPanel Keyboard Indicator
  WingPanel Keyboard Indicator
