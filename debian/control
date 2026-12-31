@@ -26,4 +26,4 @@ Depends:
   ${shlibs:Depends}
 Enhances: wingpanel
 Description: WingPanel Keyboard Indicator
- WingPanel Keyboard Indicator
+ Check and switch keyboard layouts/input methods
