@@ -24,6 +24,6 @@ Depends:
   xkb-data,
   ${misc:Depends},
   ${shlibs:Depends}
-Enhances: wingpanel
+Enhances: io.elementary.wingpanel
 Description: WingPanel Keyboard Indicator
  Check and switch keyboard layouts/input methods
